@@ -1,0 +1,14 @@
+rss=  21 MiB  Before start
+rss=1046 MiB  round 0
+rss=2070 MiB  round 1
+rss=2070 MiB  round 2
+rss=2326 MiB  round 3
+rss=2070 MiB  round 4
+rss=2070 MiB  round 5
+rss=2070 MiB  round 6
+rss=2070 MiB  round 7
+rss=2070 MiB  After churn on main
+rss=2070 MiB  After gc.collect() on main
+rss=  23 MiB  After churn on threads
+rss=  23 MiB  After threads are closed
+rss=  22 MiB  After threads are closed + churn on main

@@ -1,0 +1,1056 @@
+2026-12-15 17:16:30,783 - distributed.http.proxy - INFO - To route to workers diagnostics web server please install jupyter-server-proxy: python -m pip install jupyter-server-proxy
+2026-12-15 17:16:30,827 - distributed.scheduler - INFO - State start
+2026-12-15 17:16:30,832 - distributed.scheduler - INFO -   Scheduler at:     tcp://127.0.0.1:43831
+2026-12-15 17:16:30,832 - distributed.scheduler - INFO -   dashboard at:  http://127.0.0.1:8787/status
+2026-12-15 17:16:30,832 - distributed.scheduler - INFO - Registering Worker plugin shuffle
+2026-12-15 17:16:30,839 - distributed.nanny - INFO -         Start Nanny at: 'tcp://127.0.0.1:46511'
+2026-12-15 17:16:31,287 - distributed.worker - INFO -       Start worker at:      tcp://127.0.0.1:41933
+2026-12-15 17:16:31,287 - distributed.worker - INFO -          Listening to:      tcp://127.0.0.1:41933
+2026-12-15 17:16:31,287 - distributed.worker - INFO -           Worker name:                          0
+2026-12-15 17:16:31,287 - distributed.worker - INFO -          dashboard at:            127.0.0.1:37567
+2026-12-15 17:16:31,287 - distributed.worker - INFO - Waiting to connect to:      tcp://127.0.0.1:43831
+2026-12-15 17:16:31,287 - distributed.worker - INFO - -------------------------------------------------
+2026-12-15 17:16:31,287 - distributed.worker - INFO -               Threads:                         32
+2026-12-15 17:16:31,287 - distributed.worker - INFO -                Memory:                  16.00 GiB
+2026-12-15 17:16:31,287 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-803omvox
+2026-12-15 17:16:31,287 - distributed.worker - INFO - -------------------------------------------------
+2026-12-15 17:16:31,303 - distributed.scheduler - INFO - Register worker addr: tcp://127.0.0.1:41933 name: 0
+2026-12-15 17:16:31,313 - distributed.scheduler - INFO - Starting worker compute stream, tcp://127.0.0.1:41933
+2026-12-15 17:16:31,313 - distributed.core - INFO - Starting established connection to tcp://127.0.0.1:42816
+2026-12-15 17:16:31,313 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-15 17:16:31,314 - distributed.worker - INFO -         Registered to:      tcp://127.0.0.1:43831
+2026-12-15 17:16:31,314 - distributed.worker - INFO - -------------------------------------------------
+2026-12-15 17:16:31,315 - distributed.core - INFO - Starting established connection to tcp://127.0.0.1:43831
+2026-12-15 17:16:31,367 - distributed.scheduler - INFO - Receive client connection: Client-44da6188-f8ab-11f1-9883-b42e99c1ab7d
+2026-12-15 17:16:31,367 - distributed.core - INFO - Starting established connection to tcp://127.0.0.1:42818
+Dashboard available at http://localhost:8787
+2026-12-15 17:16:42,307 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:16:42,307 - distributed.worker.memory - WARNING - Unmanaged memory use is high. This may indicate a memory leak or the memory may not be released to the OS; see https://distributed.dask.org/en/latest/worker-memory.html#memory-not-released-back-to-the-os for more information. -- Unmanaged memory: 12.09 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:16:42,411 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:16:43,577 - distributed.gc - DEBUG - Calling gc.collect(). 12.293s elapsed since previous call.
+2026-12-15 17:16:43,962 - distributed.gc - INFO - full garbage collection released 4.00 GiB from 2321 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:43,963 - distributed.gc - DEBUG - gc.collect() took 0.385s
+2026-12-15 17:16:43,963 - distributed.worker.memory - WARNING - Worker is at 88% memory usage. Pausing worker.  Process memory: 14.09 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:16:43,963 - distributed.worker.memory - DEBUG - Worker is at 88% memory usage. Start spilling data to disk.
+2026-12-15 17:16:44,038 - distributed.worker.memory - WARNING - Worker is at 63% memory usage. Resuming worker. Process memory: 10.09 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:16:45,187 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:16:45,292 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:16:45,803 - distributed.gc - DEBUG - gc.collect() last took 0.385s but only 2.225s elapsed since last call; throttling until 3.852s
+2026-12-15 17:16:45,803 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:16:45,803 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:47,339 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:16:47,508 - distributed.gc - DEBUG - Calling gc.collect(). 3.931s elapsed since previous call.
+2026-12-15 17:16:47,622 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 243 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:47,622 - distributed.gc - DEBUG - gc.collect() took 0.114s
+2026-12-15 17:16:47,622 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:47,716 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:16:47,716 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:16:48,263 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:16:48,263 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:49,703 - distributed.gc - DEBUG - Calling gc.collect(). 2.195s elapsed since previous call.
+2026-12-15 17:16:49,895 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 45 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:49,895 - distributed.gc - DEBUG - gc.collect() took 0.192s
+2026-12-15 17:16:49,896 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:16:50,079 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:16:50,079 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:16:50,605 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:16:50,605 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:52,018 - distributed.gc - DEBUG - Calling gc.collect(). 2.315s elapsed since previous call.
+2026-12-15 17:16:52,120 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 72 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:52,120 - distributed.gc - DEBUG - gc.collect() took 0.102s
+2026-12-15 17:16:52,120 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:16:52,288 - distributed.gc - DEBUG - gc.collect() last took 0.102s but only 0.270s elapsed since last call; throttling until 1.018s
+2026-12-15 17:16:52,289 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:52,317 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:52,416 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:52,514 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:52,614 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:52,715 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:52,818 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:52,914 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:53,015 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:53,115 - distributed.gc - DEBUG - Calling gc.collect(). 1.097s elapsed since previous call.
+2026-12-15 17:16:53,136 - distributed.gc - DEBUG - full garbage collection released -8192 B from 48 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:53,136 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:16:53,136 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:53,216 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:53,319 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:53,415 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:16:53,436 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:53,436 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:16:53,436 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:53,516 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:53,614 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:53,715 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:16:53,736 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:53,736 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:16:53,736 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:53,817 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:53,915 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:54,015 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:16:54,036 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:54,036 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:16:54,036 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:54,114 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:54,215 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:54,318 - distributed.gc - DEBUG - Calling gc.collect(). 0.303s elapsed since previous call.
+2026-12-15 17:16:54,339 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:54,339 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:16:54,339 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:54,416 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:54,516 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:54,616 - distributed.gc - DEBUG - Calling gc.collect(). 0.298s elapsed since previous call.
+2026-12-15 17:16:54,637 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:54,638 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:16:54,638 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:54,716 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:54,819 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:54,914 - distributed.gc - DEBUG - Calling gc.collect(). 0.298s elapsed since previous call.
+2026-12-15 17:16:54,936 - distributed.gc - DEBUG - full garbage collection released 160.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:54,936 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:16:54,936 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:55,016 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:55,116 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:55,214 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:16:55,235 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:55,235 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:16:55,235 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:55,318 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:55,414 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:55,515 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:16:55,536 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:55,536 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:16:55,536 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:55,614 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:55,714 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:55,818 - distributed.gc - DEBUG - Calling gc.collect(). 0.303s elapsed since previous call.
+2026-12-15 17:16:55,839 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:55,839 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:16:55,839 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:55,916 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:56,014 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:56,114 - distributed.gc - DEBUG - Calling gc.collect(). 0.297s elapsed since previous call.
+2026-12-15 17:16:56,136 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:56,136 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:16:56,136 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:56,216 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:56,317 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:56,416 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:16:56,437 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:56,437 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:16:56,437 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:56,516 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:56,614 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:56,715 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:16:56,738 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:56,738 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:16:56,738 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:56,819 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:56,916 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:57,014 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:16:57,035 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:57,035 - distributed.gc - DEBUG - gc.collect() took 0.020s
+2026-12-15 17:16:57,035 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:57,115 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:57,215 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:57,318 - distributed.gc - DEBUG - Calling gc.collect(). 0.303s elapsed since previous call.
+2026-12-15 17:16:57,341 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:57,341 - distributed.gc - DEBUG - gc.collect() took 0.024s
+2026-12-15 17:16:57,341 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:57,416 - distributed.gc - DEBUG - gc.collect() last took 0.024s but only 0.098s elapsed since last call; throttling until 0.236s
+2026-12-15 17:16:57,416 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:57,514 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:57,615 - distributed.gc - DEBUG - Calling gc.collect(). 0.297s elapsed since previous call.
+2026-12-15 17:16:57,638 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:57,638 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:16:57,638 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:57,714 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:57,818 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:57,915 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:16:57,936 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:57,937 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:16:57,937 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:58,016 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:58,116 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:58,216 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:16:58,236 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:58,237 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:16:58,237 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:58,318 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:58,416 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:58,516 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:16:58,536 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:58,537 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:16:58,537 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:58,615 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:58,715 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:58,818 - distributed.gc - DEBUG - Calling gc.collect(). 0.302s elapsed since previous call.
+2026-12-15 17:16:58,957 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:16:58,957 - distributed.gc - DEBUG - gc.collect() took 0.139s
+2026-12-15 17:16:58,957 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:59,015 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:16:59,015 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:16:59,557 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:16:59,557 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:59,663 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:59,715 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:59,818 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:16:59,916 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:00,014 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:00,114 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:00,215 - distributed.gc - DEBUG - Calling gc.collect(). 1.396s elapsed since previous call.
+2026-12-15 17:17:00,236 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 93 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:00,236 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:00,236 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:00,319 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:00,415 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:00,515 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:00,536 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:00,536 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:00,536 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:00,616 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:00,716 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:00,817 - distributed.gc - DEBUG - Calling gc.collect(). 0.302s elapsed since previous call.
+2026-12-15 17:17:00,839 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:00,839 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:17:00,839 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:00,915 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:01,016 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:01,116 - distributed.gc - DEBUG - Calling gc.collect(). 0.298s elapsed since previous call.
+2026-12-15 17:17:01,137 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:01,137 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:01,137 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:01,216 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:01,317 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:01,416 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:01,437 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:01,437 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:01,437 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:01,516 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:01,614 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:01,715 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:01,736 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:01,736 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:01,736 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:01,819 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:01,916 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:02,014 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:02,035 - distributed.gc - INFO - full garbage collections took 16% CPU time recently (threshold: 10%)
+2026-12-15 17:17:02,035 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:02,035 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:02,036 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:02,115 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:02,216 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:02,317 - distributed.gc - DEBUG - Calling gc.collect(). 0.303s elapsed since previous call.
+2026-12-15 17:17:02,340 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:02,340 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:17:02,340 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:02,415 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:02,515 - distributed.gc - DEBUG - gc.collect() last took 0.023s but only 0.198s elapsed since last call; throttling until 0.226s
+2026-12-15 17:17:02,515 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:02,615 - distributed.gc - DEBUG - Calling gc.collect(). 0.298s elapsed since previous call.
+2026-12-15 17:17:02,636 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:02,637 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:02,637 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:02,716 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:02,819 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:02,914 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:02,935 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:02,935 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:02,935 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:03,015 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:03,116 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:03,216 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:17:03,237 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:03,237 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:03,237 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:03,319 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:03,414 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:03,515 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:03,536 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:03,536 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:03,536 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:03,616 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:03,716 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:03,817 - distributed.gc - DEBUG - Calling gc.collect(). 0.303s elapsed since previous call.
+2026-12-15 17:17:03,838 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:03,838 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:03,838 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:03,916 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:04,016 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:04,116 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:04,137 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:04,137 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:04,137 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:04,216 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:04,319 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:04,414 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:04,436 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:04,436 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:04,436 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:04,515 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:04,616 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:04,716 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:17:04,737 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:04,737 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:04,737 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:04,819 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:04,915 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:05,015 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:05,036 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:05,036 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:05,036 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:05,116 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:05,216 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:05,319 - distributed.gc - DEBUG - Calling gc.collect(). 0.304s elapsed since previous call.
+2026-12-15 17:17:05,340 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:05,340 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:05,340 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:05,415 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:05,516 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:05,616 - distributed.gc - DEBUG - Calling gc.collect(). 0.297s elapsed since previous call.
+2026-12-15 17:17:05,637 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:05,637 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:05,637 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:05,716 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:05,819 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:05,914 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:05,935 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:05,935 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:05,935 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:06,015 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:06,115 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:06,215 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:17:06,236 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:06,236 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:06,236 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:06,319 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:06,415 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:06,515 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:06,536 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:06,536 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:06,536 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:06,616 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:06,714 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:06,817 - distributed.gc - DEBUG - Calling gc.collect(). 0.302s elapsed since previous call.
+2026-12-15 17:17:06,839 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:06,839 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:06,839 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:06,916 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:07,014 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:07,114 - distributed.gc - DEBUG - Calling gc.collect(). 0.297s elapsed since previous call.
+2026-12-15 17:17:07,136 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:07,136 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:07,136 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:07,216 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:07,319 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:07,414 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:07,435 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:07,435 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:07,435 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:07,515 - distributed.gc - DEBUG - gc.collect() last took 0.021s but only 0.101s elapsed since last call; throttling until 0.210s
+2026-12-15 17:17:07,515 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:07,616 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:07,716 - distributed.gc - DEBUG - Calling gc.collect(). 0.302s elapsed since previous call.
+2026-12-15 17:17:07,737 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:07,737 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:07,737 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:07,819 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:07,914 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:08,015 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:08,035 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:08,036 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:08,036 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:08,116 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:08,216 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:08,317 - distributed.gc - DEBUG - Calling gc.collect(). 0.302s elapsed since previous call.
+2026-12-15 17:17:08,338 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:08,339 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:17:08,339 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:08,414 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:08,515 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:08,615 - distributed.gc - DEBUG - Calling gc.collect(). 0.298s elapsed since previous call.
+2026-12-15 17:17:08,636 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:08,636 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:08,636 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:08,716 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:08,817 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:08,914 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:08,935 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:08,935 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:08,935 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:09,015 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:09,115 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:09,216 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:17:09,236 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:09,237 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:09,237 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:09,316 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:09,414 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:09,514 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:09,535 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:09,535 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:09,535 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:09,616 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:09,716 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:09,817 - distributed.gc - DEBUG - Calling gc.collect(). 0.302s elapsed since previous call.
+2026-12-15 17:17:09,838 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:09,838 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:09,838 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:09,915 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:10,016 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:10,116 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:10,136 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:10,137 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:10,137 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:10,216 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:10,317 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:10,414 - distributed.gc - DEBUG - Calling gc.collect(). 0.298s elapsed since previous call.
+2026-12-15 17:17:10,435 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:10,435 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:10,435 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:10,515 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:10,615 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:10,716 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:17:10,736 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:10,736 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:10,737 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:10,816 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:10,916 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:11,014 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:11,035 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:11,035 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:11,035 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:11,115 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:11,215 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:11,316 - distributed.gc - DEBUG - Calling gc.collect(). 0.302s elapsed since previous call.
+2026-12-15 17:17:11,337 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:11,337 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:11,337 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:11,414 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:11,515 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:11,615 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:11,636 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:11,636 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:11,636 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:11,716 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:11,815 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:11,915 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:11,935 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:11,935 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:11,935 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:12,015 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:12,116 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:12,215 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:12,234 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:12,234 - distributed.gc - DEBUG - gc.collect() took 0.020s
+2026-12-15 17:17:12,234 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:12,315 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:12,414 - distributed.gc - DEBUG - Calling gc.collect(). 0.200s elapsed since previous call.
+2026-12-15 17:17:12,436 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:12,436 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:12,436 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:12,516 - distributed.gc - DEBUG - gc.collect() last took 0.021s but only 0.102s elapsed since last call; throttling until 0.215s
+2026-12-15 17:17:12,516 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:12,614 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:12,715 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:12,736 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:12,736 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:12,736 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:12,817 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:12,915 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:13,015 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:13,036 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:13,036 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:13,036 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:13,114 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:13,214 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:13,315 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:13,337 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:13,337 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:17:13,337 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:13,414 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:13,515 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:13,615 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:13,636 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:13,636 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:17:13,636 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:13,714 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:13,815 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:13,916 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:17:13,937 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:13,938 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:17:13,938 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:14,016 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:14,116 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:14,216 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:14,237 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:14,237 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:14,237 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:14,315 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:14,416 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:14,516 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:17:14,534 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:14,534 - distributed.gc - DEBUG - gc.collect() took 0.018s
+2026-12-15 17:17:14,534 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:14,615 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:14,715 - distributed.gc - DEBUG - Calling gc.collect(). 0.199s elapsed since previous call.
+2026-12-15 17:17:14,824 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:14,824 - distributed.gc - DEBUG - gc.collect() took 0.109s
+2026-12-15 17:17:14,824 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:14,916 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:14,916 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:15,453 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:15,453 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:16,925 - distributed.gc - DEBUG - Calling gc.collect(). 2.210s elapsed since previous call.
+2026-12-15 17:17:17,031 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 23 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:17,032 - distributed.gc - DEBUG - gc.collect() took 0.107s
+2026-12-15 17:17:17,032 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:17:17,201 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:17,215 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:17,315 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:17,416 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:17,516 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:17,615 - distributed.gc - DEBUG - gc.collect() last took 0.107s but only 0.690s elapsed since last call; throttling until 1.067s
+2026-12-15 17:17:17,615 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:17,715 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:17,815 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:17,914 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:18,016 - distributed.gc - DEBUG - Calling gc.collect(). 1.091s elapsed since previous call.
+2026-12-15 17:17:18,034 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 48 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:18,035 - distributed.gc - DEBUG - gc.collect() took 0.019s
+2026-12-15 17:17:18,035 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:18,114 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:18,216 - distributed.gc - DEBUG - Calling gc.collect(). 0.200s elapsed since previous call.
+2026-12-15 17:17:18,232 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:18,232 - distributed.gc - DEBUG - gc.collect() took 0.017s
+2026-12-15 17:17:18,232 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:18,315 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:18,416 - distributed.gc - DEBUG - Calling gc.collect(). 0.200s elapsed since previous call.
+2026-12-15 17:17:18,435 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:18,435 - distributed.gc - DEBUG - gc.collect() took 0.019s
+2026-12-15 17:17:18,435 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:18,514 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:18,616 - distributed.gc - DEBUG - Calling gc.collect(). 0.200s elapsed since previous call.
+2026-12-15 17:17:18,633 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:18,634 - distributed.gc - DEBUG - gc.collect() took 0.018s
+2026-12-15 17:17:18,634 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:18,715 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:18,815 - distributed.gc - DEBUG - Calling gc.collect(). 0.200s elapsed since previous call.
+2026-12-15 17:17:18,832 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:18,832 - distributed.gc - DEBUG - gc.collect() took 0.017s
+2026-12-15 17:17:18,832 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:18,915 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:19,015 - distributed.gc - DEBUG - Calling gc.collect(). 0.200s elapsed since previous call.
+2026-12-15 17:17:19,032 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:19,032 - distributed.gc - DEBUG - gc.collect() took 0.017s
+2026-12-15 17:17:19,032 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:19,115 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:19,215 - distributed.gc - DEBUG - Calling gc.collect(). 0.200s elapsed since previous call.
+2026-12-15 17:17:19,236 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:19,236 - distributed.gc - DEBUG - gc.collect() took 0.021s
+2026-12-15 17:17:19,236 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:19,317 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:19,416 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:19,516 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:17:19,532 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:19,532 - distributed.gc - DEBUG - gc.collect() took 0.017s
+2026-12-15 17:17:19,532 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:19,616 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:19,716 - distributed.gc - DEBUG - Calling gc.collect(). 0.200s elapsed since previous call.
+2026-12-15 17:17:20,003 - distributed.gc - INFO - full garbage collection released 3.00 GiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:20,003 - distributed.gc - DEBUG - gc.collect() took 0.287s
+2026-12-15 17:17:20,003 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:20,015 - distributed.worker.memory - WARNING - Worker is at 63% memory usage. Resuming worker. Process memory: 10.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:21,167 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:21,272 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:21,816 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:21,817 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:21,920 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:22,016 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:22,116 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:22,214 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:22,315 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:22,416 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:22,514 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:22,614 - distributed.gc - DEBUG - Calling gc.collect(). 2.899s elapsed since previous call.
+2026-12-15 17:17:23,027 - distributed.gc - INFO - full garbage collection released 4.00 GiB from 192 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:23,027 - distributed.gc - DEBUG - gc.collect() took 0.413s
+2026-12-15 17:17:23,027 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:23,115 - distributed.worker.memory - WARNING - Worker is at 56% memory usage. Resuming worker. Process memory: 9.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:24,898 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:25,001 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:25,513 - distributed.gc - DEBUG - gc.collect() last took 0.413s but only 2.899s elapsed since last call; throttling until 4.125s
+2026-12-15 17:17:25,513 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:25,513 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:25,618 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:25,716 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:25,817 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:25,914 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:26,014 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:26,115 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:26,215 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:26,316 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:26,415 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:26,515 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:26,615 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:26,715 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:26,816 - distributed.gc - DEBUG - Calling gc.collect(). 4.202s elapsed since previous call.
+2026-12-15 17:17:27,217 - distributed.gc - INFO - full garbage collection released 4.00 GiB from 242 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:27,217 - distributed.gc - DEBUG - gc.collect() took 0.400s
+2026-12-15 17:17:27,217 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:27,315 - distributed.worker.memory - WARNING - Worker is at 56% memory usage. Resuming worker. Process memory: 9.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:29,065 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:30,496 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:30,580 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:17:30,749 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:30,750 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:31,271 - distributed.gc - DEBUG - Calling gc.collect(). 4.454s elapsed since previous call.
+2026-12-15 17:17:31,587 - distributed.gc - INFO - full garbage collection released 3.00 GiB from 193 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:31,588 - distributed.gc - DEBUG - gc.collect() took 0.317s
+2026-12-15 17:17:31,588 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:31,588 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:32,991 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:33,087 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:17:34,390 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:34,971 - distributed.gc - DEBUG - Calling gc.collect(). 3.701s elapsed since previous call.
+2026-12-15 17:17:35,206 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 158 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:35,206 - distributed.gc - DEBUG - gc.collect() took 0.234s
+2026-12-15 17:17:35,206 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:35,206 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:35,281 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:35,808 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:37,232 - distributed.gc - DEBUG - gc.collect() last took 0.234s but only 2.260s elapsed since last call; throttling until 2.344s
+2026-12-15 17:17:37,232 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:37,317 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:17:37,487 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:37,487 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:38,093 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:39,551 - distributed.gc - DEBUG - Calling gc.collect(). 4.580s elapsed since previous call.
+2026-12-15 17:17:39,856 - distributed.gc - INFO - full garbage collection released 3.00 GiB from 186 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:39,856 - distributed.gc - DEBUG - gc.collect() took 0.305s
+2026-12-15 17:17:39,856 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:39,856 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:17:40,025 - distributed.worker.memory - WARNING - Worker is at 63% memory usage. Resuming worker. Process memory: 10.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:41,170 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:42,602 - distributed.gc - DEBUG - Calling gc.collect(). 3.051s elapsed since previous call.
+2026-12-15 17:17:42,795 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 120 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:42,796 - distributed.gc - DEBUG - gc.collect() took 0.194s
+2026-12-15 17:17:42,796 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:42,796 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:17:42,970 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:43,477 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:44,946 - distributed.gc - DEBUG - Calling gc.collect(). 2.344s elapsed since previous call.
+2026-12-15 17:17:45,145 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 70 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:45,145 - distributed.gc - DEBUG - gc.collect() took 0.199s
+2026-12-15 17:17:45,145 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:45,145 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:17:45,316 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:45,825 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:47,250 - distributed.gc - DEBUG - Calling gc.collect(). 2.304s elapsed since previous call.
+2026-12-15 17:17:47,444 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 70 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:47,444 - distributed.gc - DEBUG - gc.collect() took 0.194s
+2026-12-15 17:17:47,444 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:47,445 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:17:47,616 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:48,129 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:49,555 - distributed.gc - DEBUG - Calling gc.collect(). 2.305s elapsed since previous call.
+2026-12-15 17:17:49,658 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 70 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:49,658 - distributed.gc - DEBUG - gc.collect() took 0.103s
+2026-12-15 17:17:49,658 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:49,658 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:17:49,824 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:49,824 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:50,333 - distributed.gc - DEBUG - gc.collect() last took 0.103s but only 0.777s elapsed since last call; throttling until 1.026s
+2026-12-15 17:17:50,333 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:50,333 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:51,759 - distributed.gc - DEBUG - Calling gc.collect(). 2.203s elapsed since previous call.
+2026-12-15 17:17:51,862 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 72 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:51,862 - distributed.gc - DEBUG - gc.collect() took 0.103s
+2026-12-15 17:17:51,862 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:17:52,034 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:52,115 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:52,215 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:52,316 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:52,415 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:52,515 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:52,615 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:52,715 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:52,816 - distributed.gc - DEBUG - Calling gc.collect(). 1.058s elapsed since previous call.
+2026-12-15 17:17:52,839 - distributed.gc - DEBUG - full garbage collection released 0 B from 48 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:52,839 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:17:52,839 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:52,915 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:53,016 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:53,116 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:53,138 - distributed.gc - DEBUG - full garbage collection released 136.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:53,138 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:17:53,138 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:53,216 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:53,317 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:53,414 - distributed.gc - DEBUG - Calling gc.collect(). 0.298s elapsed since previous call.
+2026-12-15 17:17:53,544 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:53,544 - distributed.gc - DEBUG - gc.collect() took 0.130s
+2026-12-15 17:17:53,544 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:53,615 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:53,616 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:54,142 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:54,142 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:55,595 - distributed.gc - DEBUG - Calling gc.collect(). 2.181s elapsed since previous call.
+2026-12-15 17:17:55,703 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 23 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:55,703 - distributed.gc - DEBUG - gc.collect() took 0.108s
+2026-12-15 17:17:55,703 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:17:55,871 - distributed.gc - DEBUG - gc.collect() last took 0.108s but only 0.276s elapsed since last call; throttling until 1.080s
+2026-12-15 17:17:55,871 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:55,915 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:56,015 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:56,116 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:56,216 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:56,315 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:56,415 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:56,515 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:56,616 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:56,716 - distributed.gc - DEBUG - Calling gc.collect(). 1.121s elapsed since previous call.
+2026-12-15 17:17:56,739 - distributed.gc - DEBUG - full garbage collection released 136.00 kiB from 48 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:56,739 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:17:56,739 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:56,816 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:56,915 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:57,015 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:57,037 - distributed.gc - DEBUG - full garbage collection released 72.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:57,037 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:17:57,037 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:57,114 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:57,215 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:57,316 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:17:57,348 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:57,348 - distributed.gc - DEBUG - gc.collect() took 0.031s
+2026-12-15 17:17:57,348 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:57,416 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:57,515 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:57,616 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:57,715 - distributed.gc - DEBUG - Calling gc.collect(). 0.398s elapsed since previous call.
+2026-12-15 17:17:57,737 - distributed.gc - DEBUG - full garbage collection released 72.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:57,737 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:17:57,737 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:57,815 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:57,914 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:58,015 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:17:58,038 - distributed.gc - DEBUG - full garbage collection released 72.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:58,038 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:17:58,039 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:58,116 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:58,215 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:58,316 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:17:58,338 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:58,338 - distributed.gc - DEBUG - gc.collect() took 0.022s
+2026-12-15 17:17:58,338 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:58,414 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:58,515 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:58,615 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:17:58,749 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:17:58,749 - distributed.gc - DEBUG - gc.collect() took 0.134s
+2026-12-15 17:17:58,749 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:17:58,816 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:58,816 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:17:59,322 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:17:59,322 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:00,762 - distributed.gc - DEBUG - Calling gc.collect(). 2.147s elapsed since previous call.
+2026-12-15 17:18:00,951 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 23 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:00,951 - distributed.gc - DEBUG - gc.collect() took 0.189s
+2026-12-15 17:18:00,951 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:01,119 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:01,119 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:01,625 - distributed.gc - DEBUG - gc.collect() last took 0.189s but only 0.863s elapsed since last call; throttling until 1.886s
+2026-12-15 17:18:01,625 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:01,625 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:03,051 - distributed.gc - DEBUG - Calling gc.collect(). 2.289s elapsed since previous call.
+2026-12-15 17:18:03,351 - distributed.gc - INFO - full garbage collections took 15% CPU time recently (threshold: 10%)
+2026-12-15 17:18:03,351 - distributed.gc - INFO - full garbage collection released 3.00 GiB from 72 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:03,352 - distributed.gc - DEBUG - gc.collect() took 0.301s
+2026-12-15 17:18:03,352 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:03,531 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:04,089 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:05,552 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:05,643 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:05,811 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:05,811 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:05,815 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:06,422 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:07,851 - distributed.gc - DEBUG - Calling gc.collect(). 4.800s elapsed since previous call.
+2026-12-15 17:18:08,058 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 142 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:08,058 - distributed.gc - DEBUG - gc.collect() took 0.207s
+2026-12-15 17:18:08,058 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:08,058 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:08,223 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:08,769 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:10,206 - distributed.gc - DEBUG - Calling gc.collect(). 2.355s elapsed since previous call.
+2026-12-15 17:18:10,311 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 70 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:10,311 - distributed.gc - DEBUG - gc.collect() took 0.105s
+2026-12-15 17:18:10,311 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:10,311 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:10,481 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:10,481 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:11,009 - distributed.gc - DEBUG - gc.collect() last took 0.105s but only 0.803s elapsed since last call; throttling until 1.046s
+2026-12-15 17:18:11,009 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:11,010 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:12,429 - distributed.gc - DEBUG - Calling gc.collect(). 2.223s elapsed since previous call.
+2026-12-15 17:18:12,709 - distributed.gc - INFO - full garbage collection released 3.00 GiB from 72 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:12,709 - distributed.gc - DEBUG - gc.collect() took 0.280s
+2026-12-15 17:18:12,710 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:12,875 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:13,423 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:14,861 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:14,945 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:15,114 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:15,114 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:15,643 - distributed.gc - DEBUG - Calling gc.collect(). 3.214s elapsed since previous call.
+2026-12-15 17:18:15,869 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 142 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:15,869 - distributed.gc - DEBUG - gc.collect() took 0.226s
+2026-12-15 17:18:15,869 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:15,869 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:17,272 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:17,359 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:18,061 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:18,160 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:18,690 - distributed.gc - DEBUG - Calling gc.collect(). 3.047s elapsed since previous call.
+2026-12-15 17:18:18,819 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 120 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:18,819 - distributed.gc - DEBUG - gc.collect() took 0.129s
+2026-12-15 17:18:18,819 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:18,819 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:20,210 - distributed.gc - DEBUG - Calling gc.collect(). 1.520s elapsed since previous call.
+2026-12-15 17:18:20,313 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 1 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:20,313 - distributed.gc - DEBUG - gc.collect() took 0.103s
+2026-12-15 17:18:20,314 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:20,484 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:20,484 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:20,994 - distributed.gc - DEBUG - gc.collect() last took 0.103s but only 0.784s elapsed since last call; throttling until 1.033s
+2026-12-15 17:18:20,994 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:20,994 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:22,420 - distributed.gc - DEBUG - Calling gc.collect(). 2.210s elapsed since previous call.
+2026-12-15 17:18:22,900 - distributed.gc - INFO - full garbage collection released 5.00 GiB from 72 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:22,900 - distributed.gc - DEBUG - gc.collect() took 0.480s
+2026-12-15 17:18:22,900 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:23,070 - distributed.worker.memory - WARNING - Worker is at 56% memory usage. Resuming worker. Process memory: 9.10 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:24,823 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:26,245 - distributed.gc - DEBUG - gc.collect() last took 0.480s but only 3.826s elapsed since last call; throttling until 4.800s
+2026-12-15 17:18:26,246 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:26,246 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:26,500 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:26,500 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:27,136 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:28,556 - distributed.gc - DEBUG - Calling gc.collect(). 6.137s elapsed since previous call.
+2026-12-15 17:18:29,012 - distributed.gc - INFO - full garbage collection released 5.00 GiB from 220 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:29,012 - distributed.gc - DEBUG - gc.collect() took 0.456s
+2026-12-15 17:18:29,013 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:29,013 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:29,015 - distributed.worker.memory - WARNING - Worker is at 50% memory usage. Resuming worker. Process memory: 8.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:32,308 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:33,730 - distributed.gc - DEBUG - Calling gc.collect(). 5.174s elapsed since previous call.
+2026-12-15 17:18:34,202 - distributed.gc - INFO - full garbage collection released 5.00 GiB from 270 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:34,202 - distributed.gc - DEBUG - gc.collect() took 0.472s
+2026-12-15 17:18:34,202 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:34,203 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:34,378 - distributed.worker.memory - WARNING - Worker is at 50% memory usage. Resuming worker. Process memory: 8.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:38,248 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:39,673 - distributed.gc - DEBUG - Calling gc.collect(). 5.943s elapsed since previous call.
+2026-12-15 17:18:40,053 - distributed.gc - INFO - full garbage collection released 4.00 GiB from 320 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:40,053 - distributed.gc - DEBUG - gc.collect() took 0.380s
+2026-12-15 17:18:40,053 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:40,054 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:40,217 - distributed.worker.memory - WARNING - Worker is at 56% memory usage. Resuming worker. Process memory: 9.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:41,998 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:42,098 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:43,390 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:44,830 - distributed.gc - DEBUG - Calling gc.collect(). 5.157s elapsed since previous call.
+2026-12-15 17:18:45,130 - distributed.gc - INFO - full garbage collection released 3.00 GiB from 268 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:45,130 - distributed.gc - DEBUG - gc.collect() took 0.300s
+2026-12-15 17:18:45,130 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:45,130 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:45,298 - distributed.worker.memory - WARNING - Worker is at 63% memory usage. Resuming worker. Process memory: 10.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:46,453 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:47,872 - distributed.gc - DEBUG - Calling gc.collect(). 3.042s elapsed since previous call.
+2026-12-15 17:18:48,162 - distributed.gc - INFO - full garbage collection released 3.00 GiB from 121 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:48,162 - distributed.gc - DEBUG - gc.collect() took 0.290s
+2026-12-15 17:18:48,162 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:48,162 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:48,332 - distributed.worker.memory - WARNING - Worker is at 63% memory usage. Resuming worker. Process memory: 10.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:50,189 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:51,623 - distributed.gc - DEBUG - Calling gc.collect(). 3.751s elapsed since previous call.
+2026-12-15 17:18:51,827 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 170 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:51,827 - distributed.gc - DEBUG - gc.collect() took 0.204s
+2026-12-15 17:18:51,827 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:51,827 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:51,998 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:52,516 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:53,935 - distributed.gc - DEBUG - Calling gc.collect(). 2.312s elapsed since previous call.
+2026-12-15 17:18:54,317 - distributed.gc - INFO - full garbage collection released 4.00 GiB from 70 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:54,317 - distributed.gc - DEBUG - gc.collect() took 0.382s
+2026-12-15 17:18:54,317 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:54,318 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:54,482 - distributed.worker.memory - WARNING - Worker is at 56% memory usage. Resuming worker. Process memory: 9.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:56,266 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:57,734 - distributed.gc - DEBUG - gc.collect() last took 0.382s but only 3.799s elapsed since last call; throttling until 3.824s
+2026-12-15 17:18:57,734 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:57,824 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:18:57,993 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:57,993 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:58,541 - distributed.gc - DEBUG - Calling gc.collect(). 4.606s elapsed since previous call.
+2026-12-15 17:18:58,662 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 242 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:58,662 - distributed.gc - DEBUG - gc.collect() took 0.121s
+2026-12-15 17:18:58,662 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:58,662 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:58,739 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:58,739 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:18:59,264 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:18:59,264 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:59,346 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:59,416 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:59,516 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:59,614 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:59,715 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:59,816 - distributed.gc - DEBUG - Calling gc.collect(). 1.274s elapsed since previous call.
+2026-12-15 17:18:59,838 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 164 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:18:59,839 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:18:59,839 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:18:59,914 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:00,014 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:00,114 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:19:00,137 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:00,137 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:19:00,137 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:00,214 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:00,315 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:00,415 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:19:00,438 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:00,438 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:19:00,438 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:00,516 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:00,614 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:00,715 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:19:00,738 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:00,738 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:19:00,738 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:00,817 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:00,916 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:01,014 - distributed.gc - DEBUG - Calling gc.collect(). 0.299s elapsed since previous call.
+2026-12-15 17:19:01,037 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:01,037 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:19:01,037 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:01,116 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:01,214 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:01,315 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:19:01,338 - distributed.gc - DEBUG - full garbage collection released 0 B from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:01,338 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:19:01,338 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:01,416 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:01,514 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:01,615 - distributed.gc - DEBUG - Calling gc.collect(). 0.300s elapsed since previous call.
+2026-12-15 17:19:01,638 - distributed.gc - DEBUG - full garbage collection released 68.00 kiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:01,638 - distributed.gc - DEBUG - gc.collect() took 0.023s
+2026-12-15 17:19:01,638 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:01,716 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:01,815 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:01,916 - distributed.gc - DEBUG - Calling gc.collect(). 0.301s elapsed since previous call.
+2026-12-15 17:19:02,050 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:02,051 - distributed.gc - DEBUG - gc.collect() took 0.135s
+2026-12-15 17:19:02,051 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:02,115 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:02,115 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:19:02,614 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:02,614 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:04,056 - distributed.gc - DEBUG - Calling gc.collect(). 2.140s elapsed since previous call.
+2026-12-15 17:19:04,250 - distributed.gc - INFO - full garbage collections took 13% CPU time recently (threshold: 10%)
+2026-12-15 17:19:04,250 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 23 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:04,250 - distributed.gc - DEBUG - gc.collect() took 0.194s
+2026-12-15 17:19:04,251 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:19:04,425 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:04,425 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:19:04,963 - distributed.gc - DEBUG - gc.collect() last took 0.194s but only 0.907s elapsed since last call; throttling until 1.942s
+2026-12-15 17:19:04,963 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:04,964 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:06,388 - distributed.gc - DEBUG - Calling gc.collect(). 2.332s elapsed since previous call.
+2026-12-15 17:19:06,671 - distributed.gc - INFO - full garbage collection released 3.00 GiB from 72 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:06,671 - distributed.gc - DEBUG - gc.collect() took 0.283s
+2026-12-15 17:19:06,671 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:19:06,838 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:07,376 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:19:08,808 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:08,897 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:19:09,069 - distributed.worker.memory - WARNING - Worker is at 75% memory usage. Resuming worker. Process memory: 12.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:09,069 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:19:09,596 - distributed.gc - DEBUG - Calling gc.collect(). 3.208s elapsed since previous call.
+2026-12-15 17:19:09,722 - distributed.gc - INFO - full garbage collection released 1.00 GiB from 144 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:09,723 - distributed.gc - DEBUG - gc.collect() took 0.126s
+2026-12-15 17:19:09,723 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:09,723 - distributed.worker.memory - DEBUG - Worker is at 82% memory usage. Start spilling data to disk.
+2026-12-15 17:19:11,115 - distributed.gc - DEBUG - Calling gc.collect(). 1.519s elapsed since previous call.
+2026-12-15 17:19:11,303 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 0 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:11,303 - distributed.gc - DEBUG - gc.collect() took 0.188s
+2026-12-15 17:19:11,304 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:19:11,475 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:11,979 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:19:13,437 - distributed.gc - DEBUG - Calling gc.collect(). 2.321s elapsed since previous call.
+2026-12-15 17:19:13,725 - distributed.gc - INFO - full garbage collection released 3.00 GiB from 70 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:13,725 - distributed.gc - DEBUG - gc.collect() took 0.288s
+2026-12-15 17:19:13,725 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:13,725 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:19:13,895 - distributed.worker.memory - WARNING - Worker is at 63% memory usage. Resuming worker. Process memory: 10.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:15,793 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:19:17,215 - distributed.gc - DEBUG - Calling gc.collect(). 3.778s elapsed since previous call.
+2026-12-15 17:19:17,409 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 170 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:17,410 - distributed.gc - DEBUG - gc.collect() took 0.195s
+2026-12-15 17:19:17,410 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:17,410 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:19:17,574 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:18,102 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:19:19,564 - distributed.gc - DEBUG - Calling gc.collect(). 2.350s elapsed since previous call.
+2026-12-15 17:19:19,764 - distributed.gc - INFO - full garbage collection released 2.00 GiB from 70 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:19,764 - distributed.gc - DEBUG - gc.collect() took 0.199s
+2026-12-15 17:19:19,764 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:19,764 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:19:19,935 - distributed.worker.memory - WARNING - Worker is at 69% memory usage. Resuming worker. Process memory: 11.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:20,469 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:19:21,920 - distributed.gc - DEBUG - Calling gc.collect(). 2.356s elapsed since previous call.
+2026-12-15 17:19:22,205 - distributed.gc - INFO - full garbage collection released 3.00 GiB from 70 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:22,205 - distributed.gc - DEBUG - gc.collect() took 0.284s
+2026-12-15 17:19:22,205 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:22,205 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:19:22,376 - distributed.worker.memory - WARNING - Worker is at 63% memory usage. Resuming worker. Process memory: 10.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:23,547 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:19:24,967 - distributed.gc - DEBUG - Calling gc.collect(). 3.046s elapsed since previous call.
+2026-12-15 17:19:25,336 - distributed.gc - INFO - full garbage collection released 4.00 GiB from 121 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:25,337 - distributed.gc - DEBUG - gc.collect() took 0.370s
+2026-12-15 17:19:25,337 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:25,337 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:19:25,505 - distributed.worker.memory - WARNING - Worker is at 56% memory usage. Resuming worker. Process memory: 9.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:27,266 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:19:28,681 - distributed.gc - DEBUG - Calling gc.collect(). 3.714s elapsed since previous call.
+2026-12-15 17:19:29,051 - distributed.gc - INFO - full garbage collection released 4.00 GiB from 170 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:29,052 - distributed.gc - DEBUG - gc.collect() took 0.371s
+2026-12-15 17:19:29,052 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:29,052 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:19:29,231 - distributed.worker.memory - WARNING - Worker is at 56% memory usage. Resuming worker. Process memory: 9.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:31,024 - distributed.worker.memory - DEBUG - Worker is at 76% memory usage. Start spilling data to disk.
+2026-12-15 17:19:32,439 - distributed.gc - DEBUG - Calling gc.collect(). 3.758s elapsed since previous call.
+2026-12-15 17:19:32,808 - distributed.gc - INFO - full garbage collection released 4.00 GiB from 150 reference cycles (threshold: 9.54 MiB)
+2026-12-15 17:19:32,808 - distributed.gc - DEBUG - gc.collect() took 0.369s
+2026-12-15 17:19:32,808 - distributed.worker.memory - WARNING - Worker is at 81% memory usage. Pausing worker.  Process memory: 13.11 GiB -- Worker memory limit: 16.00 GiB
+2026-12-15 17:19:32,808 - distributed.worker.memory - DEBUG - Moved 1 tasks worth 1.00 GiB to disk
+2026-12-15 17:19:32,821 - distributed.scheduler - INFO - Remove client Client-44da6188-f8ab-11f1-9883-b42e99c1ab7d
+2026-12-15 17:19:32,821 - distributed.core - INFO - Received 'close-stream' from tcp://127.0.0.1:42818; closing.
+2026-12-15 17:19:32,821 - distributed.scheduler - INFO - Remove client Client-44da6188-f8ab-11f1-9883-b42e99c1ab7d
+2026-12-15 17:19:32,822 - distributed.scheduler - INFO - Close client connection: Client-44da6188-f8ab-11f1-9883-b42e99c1ab7d
+2026-12-15 17:19:32,823 - distributed.scheduler - INFO - Retire worker addresses (stimulus_id='retire-workers-1797355172.8233588') (0,)
+2026-12-15 17:19:32,823 - distributed.nanny - INFO - Closing Nanny at 'tcp://127.0.0.1:46511'. Reason: nanny-close
+2026-12-15 17:19:32,824 - distributed.nanny - INFO - Nanny asking worker to close. Reason: nanny-close
+2026-12-15 17:19:32,976 - distributed.worker - INFO - Stopping worker at tcp://127.0.0.1:41933. Reason: nanny-close
+2026-12-15 17:19:32,978 - distributed.worker - INFO - Removing Worker plugin shuffle
+2026-12-15 17:19:32,979 - distributed.core - INFO - Connection to tcp://127.0.0.1:43831 has been closed.
+2026-12-15 17:19:32,979 - distributed.core - INFO - Received 'close-stream' from tcp://127.0.0.1:42816; closing.
+2026-12-15 17:19:32,980 - distributed.scheduler - INFO - Remove worker addr: tcp://127.0.0.1:41933 name: 0 (stimulus_id='handle-worker-cleanup-1797355172.9801311')
+2026-12-15 17:19:32,980 - distributed.scheduler - INFO - Lost all workers
+2026-12-15 17:19:33,110 - distributed.nanny - INFO - Worker closed
+2026-12-15 17:19:33,982 - distributed.nanny - INFO - Nanny at 'tcp://127.0.0.1:46511' closed.
+2026-12-15 17:19:33,983 - distributed.scheduler - INFO - Closing scheduler. Reason: unknown
+2026-12-15 17:19:33,984 - distributed.scheduler - INFO - Scheduler closing all comms

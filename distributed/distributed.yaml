@@ -1,9 +1,10 @@
 distributed:
   version: 2
-  # logging:
-  #   distributed: info
+  logging:
+    distributed: info
   #   distributed.client: warning
-  #   distributed.gc: warning
+    distributed.gc: debug
+    distributed.worker.memory: debug
   #   bokeh: error
   #   # http://stackoverflow.com/questions/21234772/python-tornado-disable-logging-to-stderr
   #   tornado: critical

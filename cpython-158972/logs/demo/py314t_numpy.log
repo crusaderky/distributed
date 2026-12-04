@@ -1,0 +1,43 @@
+2026-12-17 17:07:15,142 - distributed.http.proxy - INFO - To route to workers diagnostics web server please install jupyter-server-proxy: python -m pip install jupyter-server-proxy
+2026-12-17 17:07:15,180 - distributed.scheduler - INFO - State start
+2026-12-17 17:07:15,184 - distributed.scheduler - INFO -   Scheduler at:     tcp://127.0.0.1:40767
+2026-12-17 17:07:15,185 - distributed.scheduler - INFO -   dashboard at:  http://127.0.0.1:8787/status
+2026-12-17 17:07:15,185 - distributed.scheduler - INFO - Registering Worker plugin shuffle
+2026-12-17 17:07:15,191 - distributed.nanny - INFO -         Start Nanny at: 'tcp://127.0.0.1:33221'
+2026-12-17 17:07:15,552 - distributed.worker - INFO -       Start worker at:      tcp://127.0.0.1:44355
+2026-12-17 17:07:15,552 - distributed.worker - INFO -          Listening to:      tcp://127.0.0.1:44355
+2026-12-17 17:07:15,552 - distributed.worker - INFO -           Worker name:                          0
+2026-12-17 17:07:15,552 - distributed.worker - INFO -          dashboard at:            127.0.0.1:43917
+2026-12-17 17:07:15,552 - distributed.worker - INFO - Waiting to connect to:      tcp://127.0.0.1:40767
+2026-12-17 17:07:15,552 - distributed.worker - INFO - -------------------------------------------------
+2026-12-17 17:07:15,553 - distributed.worker - INFO -               Threads:                         32
+2026-12-17 17:07:15,553 - distributed.worker - INFO -                Memory:                  16.00 GiB
+2026-12-17 17:07:15,553 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-x48p3cjs
+2026-12-17 17:07:15,553 - distributed.worker - INFO - -------------------------------------------------
+2026-12-17 17:07:15,562 - distributed.scheduler - INFO - Register worker addr: tcp://127.0.0.1:44355 name: 0
+2026-12-17 17:07:15,573 - distributed.scheduler - INFO - Starting worker compute stream, tcp://127.0.0.1:44355
+2026-12-17 17:07:15,573 - distributed.core - INFO - Starting established connection to tcp://127.0.0.1:49560
+2026-12-17 17:07:15,573 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-17 17:07:15,573 - distributed.worker - INFO -         Registered to:      tcp://127.0.0.1:40767
+2026-12-17 17:07:15,573 - distributed.worker - INFO - -------------------------------------------------
+2026-12-17 17:07:15,574 - distributed.core - INFO - Starting established connection to tcp://127.0.0.1:40767
+2026-12-17 17:07:15,607 - distributed.scheduler - INFO - Receive client connection: Client-4e917741-fa3c-11f1-8e6f-b42e99c1ab7d
+2026-12-17 17:07:15,607 - distributed.core - INFO - Starting established connection to tcp://127.0.0.1:49566
+2026-12-17 17:10:15,644 - distributed.scheduler - INFO - Remove client Client-4e917741-fa3c-11f1-8e6f-b42e99c1ab7d
+2026-12-17 17:10:15,644 - distributed.core - INFO - Received 'close-stream' from tcp://127.0.0.1:49566; closing.
+2026-12-17 17:10:15,645 - distributed.scheduler - INFO - Remove client Client-4e917741-fa3c-11f1-8e6f-b42e99c1ab7d
+2026-12-17 17:10:15,645 - distributed.scheduler - INFO - Close client connection: Client-4e917741-fa3c-11f1-8e6f-b42e99c1ab7d
+2026-12-17 17:10:15,646 - distributed.scheduler - INFO - Retire worker addresses (stimulus_id='retire-workers-1797527415.6462815') (0,)
+2026-12-17 17:10:15,646 - distributed.nanny - INFO - Closing Nanny at 'tcp://127.0.0.1:33221'. Reason: nanny-close
+2026-12-17 17:10:15,646 - distributed.nanny - INFO - Nanny asking worker to close. Reason: nanny-close
+2026-12-17 17:10:15,647 - distributed.worker - INFO - Stopping worker at tcp://127.0.0.1:44355. Reason: nanny-close
+2026-12-17 17:10:15,647 - distributed.worker - INFO - Removing Worker plugin shuffle
+2026-12-17 17:10:15,649 - distributed.core - INFO - Received 'close-stream' from tcp://127.0.0.1:49560; closing.
+2026-12-17 17:10:15,649 - distributed.core - INFO - Connection to tcp://127.0.0.1:40767 has been closed.
+2026-12-17 17:10:15,649 - distributed.scheduler - INFO - Remove worker addr: tcp://127.0.0.1:44355 name: 0 (stimulus_id='handle-worker-cleanup-1797527415.6494')
+2026-12-17 17:10:15,649 - distributed.scheduler - INFO - Lost all workers
+2026-12-17 17:10:15,652 - distributed.nanny - INFO - Worker closed
+2026-12-17 17:10:15,797 - distributed.nanny - INFO - Nanny at 'tcp://127.0.0.1:33221' closed.
+2026-12-17 17:10:15,797 - distributed.scheduler - INFO - Closing scheduler. Reason: unknown
+2026-12-17 17:10:15,798 - distributed.scheduler - INFO - Scheduler closing all comms
+Dashboard available at http://localhost:8787
